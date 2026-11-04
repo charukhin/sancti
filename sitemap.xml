@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/css" href="https://www.xml-sitemaps.com/css/sitemap.css"?>
+
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
        <loc>https://www.sancti.lat/index.html</loc>
-       <lastmod>2026-09-28T20:51:18+00:00</lastmod>
+       <lastmod>2026-11-04T20:41:10+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
@@ -50,6 +50,11 @@
   <url>
        <loc>https://www.sancti.lat/hildebrand.html</loc>
        <lastmod>2025-05-23T00:00:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://www.sancti.lat/lincoln.html</loc>
+       <lastmod>2025-11-04T00:00:00+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
